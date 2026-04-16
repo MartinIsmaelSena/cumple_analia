@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para vos 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ✨ FLASH -->
+<div class="flash" id="flash"></div>
+
+<!-- 🔐 CLAVE -->
+<div class="pantalla active" id="clave">
+  <h2>Código de mi celular 💖</h2>
+
+  <input type="password" id="inputClave" placeholder="••••••">
+
+  <button onclick="validar()">Entrar</button>
+
+  <!-- 🌙 BOTÓN MODO -->
+  <button onclick="toggleModo()" id="btnModo">🌙 Modo oscuro</button>
+
+  <p id="error"></p>
+  <p id="pista"></p>
+</div>
+
+<!-- 💌 EXPERIENCIA -->
+<div class="pantalla" id="exp">
+  <p class="texto" id="texto"></p>
+  <button onclick="next()">Continuar</button>
+</div>
+
+<!-- 🤔 FINAL -->
+<div class="pantalla" id="final">
+  <p class="texto">
+    ¿Esta página la querés solo por tu cumpleaños o para siempre?
+  </p>
+
+  <button onclick="responder('cumple')">Solo hoy</button>
+  <button onclick="responder('siempre')">Para siempre 💖</button>
+</div>
+
+<!-- 🔚 PANTALLA FINAL -->
+<div class="pantalla" id="despedida">
+  <p class="texto" id="mensajeFinal"></p>
+
+  <button onclick="reiniciar()">Leer de nuevo 💖</button>
+  <button onclick="salir()">Salir 👋</button>
+  
+  <div class="reacciones">
+  <button onclick="reaccion('amor')">💖</button>
+  <button onclick="reaccion('emocion')">🥹</button>
+  <button onclick="reaccion('cursi')">😏</button>
+</div>
+
+<div id="respuestaReaccion"></div>
+</div>
+
+<!-- 💖 MODO SIEMPRE -->
+<div class="pantalla" id="siempre">
+  <p class="texto">
+    💖 Sabía que ibas a elegir quedarte...<br><br>
+    Esta página ahora es tuya, para siempre.
+  </p>
+</div>
+
+<!-- 🎧 MÚSICA -->
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 📜 SCRIPT -->
+<script src="script.js"></script>
+
+<footer class="firma">
+  © 2026 Ismael.Cenn – Todos los derechos reservados
+</footer>
+
+</body>
+</html>
